@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>jetson-dataset</title>
+<style>:root{color-scheme:light dark}body{font:17px/1.6 system-ui,sans-serif;max-width:42rem;margin:0 auto;padding:2.5rem 1.25rem}h1{line-height:1.2}h2{margin-top:2rem;font-size:1.2rem}footer{margin-top:3rem;font-size:.9rem;opacity:.75}</style>
+</head>
+<body>
+<h1>jetson-dataset</h1>
+<p>A personal tool that backs up road camera pictures from one NVIDIA Jetson computer to its owner's own Google Drive.</p>
+<h2>What it does</h2>
+<ul>
+<li>A camera program on the Jetson saves still pictures of a road, each with a small text file (time, detected vehicle types and their positions).</li>
+<li>This tool uploads those files to the owner's Google Drive, using <a href="https://rclone.org/">rclone</a>.</li>
+<li>The owner uses the pictures to train a truck detection model.</li>
+</ul>
+<h2>Who can use it</h2>
+<p>Only its owner. It is not a public service and has no sign-up.</p>
+<h2>Google Drive access</h2>
+<p>It asks for one permission, <code>drive.file</code>. With it, the tool can only see and change files that it created itself. It cannot see the other files in the Drive.</p>
+<p><a href="privacy.html">Privacy policy</a></p>
+<footer>Run by <a href="https://github.com/dark-cyber37">dark-cyber37</a></footer>
+</body>
+</html>
